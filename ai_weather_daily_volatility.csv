@@ -1,0 +1,58 @@
+engine,day,answers,citation_rate_pct,domain_turnover_pct,engine_drift_score,engine_state
+ChatGPT,2026-11-09,792,95.3,33.3,59,Choppy
+ChatGPT,2026-11-10,27,92.6,88.9,59,Choppy
+ChatGPT,2026-11-11,274,85.8,82.4,59,Choppy
+ChatGPT,2026-11-12,20,100.0,97.4,59,Choppy
+ChatGPT,2026-11-14,10,90.0,100.0,59,Choppy
+ChatGPT,2026-11-16,210,98.6,100.0,59,Choppy
+ChatGPT,2026-11-20,400,99.0,100.0,59,Choppy
+ChatGPT,2026-11-21,10,100.0,100.0,59,Choppy
+ChatGPT,2026-11-22,20,100.0,97.4,59,Choppy
+ChatGPT,2026-11-23,20,100.0,100.0,59,Choppy
+Google AI Overviews,2026-11-09,667,88.6,78.8,95,Storm
+Google AI Overviews,2026-11-10,22,95.5,85.7,95,Storm
+Google AI Overviews,2026-11-11,246,80.1,75.0,95,Storm
+Google AI Overviews,2026-11-12,20,45.0,94.4,95,Storm
+Google AI Overviews,2026-11-14,10,20.0,100.0,95,Storm
+Google AI Overviews,2026-11-16,154,75.3,100.0,95,Storm
+Google AI Overviews,2026-11-20,361,95.8,100.0,95,Storm
+Google AI Overviews,2026-11-21,9,77.8,100.0,95,Storm
+Google AI Overviews,2026-11-22,20,80.0,97.0,95,Storm
+Google AI Overviews,2026-11-23,20,90.0,91.9,95,Storm
+Google AI Mode,2026-11-09,665,70.8,66.7,74,Storm
+Google AI Mode,2026-11-10,27,92.6,85.7,74,Storm
+Google AI Mode,2026-11-11,274,73.7,85.7,74,Storm
+Google AI Mode,2026-11-12,20,90.0,94.7,74,Storm
+Google AI Mode,2026-11-14,10,100.0,97.1,74,Storm
+Google AI Mode,2026-11-16,210,98.1,100.0,74,Storm
+Google AI Mode,2026-11-20,400,94.2,100.0,74,Storm
+Google AI Mode,2026-11-21,10,90.0,100.0,74,Storm
+Google AI Mode,2026-11-22,19,89.5,96.7,74,Storm
+Google AI Mode,2026-11-23,20,95.0,100.0,74,Storm
+Gemini,2026-11-09,687,87.5,78.8,93,Storm
+Gemini,2026-11-10,27,92.6,100.0,93,Storm
+Gemini,2026-11-11,274,74.8,88.9,93,Storm
+Gemini,2026-11-12,20,90.0,97.4,93,Storm
+Gemini,2026-11-14,10,100.0,100.0,93,Storm
+Gemini,2026-11-16,210,95.2,100.0,93,Storm
+Gemini,2026-11-20,400,99.0,100.0,93,Storm
+Gemini,2026-11-21,10,70.0,100.0,93,Storm
+Gemini,2026-11-22,20,55.0,100.0,93,Storm
+Gemini,2026-11-23,20,95.0,100.0,93,Storm
+Claude,2026-11-07,99,99.0,88.9,63,Choppy
+Claude,2026-11-09,147,98.0,51.9,63,Choppy
+Claude,2026-11-10,11,100.0,85.7,63,Choppy
+Claude,2026-11-11,207,86.5,100.0,63,Choppy
+Claude,2026-11-12,20,90.0,97.4,63,Choppy
+Claude,2026-11-16,70,100.0,100.0,63,Choppy
+Claude,2026-11-20,80,100.0,97.4,63,Choppy
+Claude,2026-11-21,10,80.0,97.4,63,Choppy
+Claude,2026-11-22,10,80.0,97.4,63,Choppy
+Claude,2026-11-23,10,100.0,100.0,63,Choppy
+Perplexity,2026-11-06,11,100.0,,38,Breezy
+Perplexity,2026-11-07,104,100.0,82.4,38,Breezy
+Perplexity,2026-11-09,161,100.0,78.8,38,Breezy
+Perplexity,2026-11-10,8,100.0,88.9,38,Breezy
+Perplexity,2026-11-11,19,100.0,62.1,38,Breezy
+Perplexity,2026-11-16,70,100.0,100.0,38,Breezy
+Perplexity,2026-11-20,80,100.0,100.0,38,Breezy

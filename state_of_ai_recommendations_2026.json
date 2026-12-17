@@ -1,0 +1,550 @@
+{
+  "dataset": "State of AI Recommendations Index and AI Weather Drift Dataset (2026)",
+  "publisher": "LLM Monster (Tevelis Limited)",
+  "canonical_urls": {
+    "index": "https://llmmonster.com/index/",
+    "ai_weather": "https://llmmonster.com/ai-weather/",
+    "free_scan": "https://llmmonster.com/scan/",
+    "gsc_ai_viewer": "https://llmmonster.com/tools/gsc-ai-report/",
+    "agent_check": "https://llmmonster.com/agent-check/"
+  },
+  "license": "CC-BY-4.0",
+  "generated_at": "2026-11-26T20:17:48Z",
+  "summary": {
+    "answers_measured": 10128,
+    "audits_measured": 50,
+    "total_citations": 43696,
+    "third_party_citations": 41041,
+    "third_party_share_pct": 93.9,
+    "own_site_citations": 2655,
+    "own_site_share_pct": 6.1,
+    "days_span": [
+      "2026-11-06",
+      "2026-11-23"
+    ],
+    "overall_drift_score": 70,
+    "overall_weather_state": "Storm"
+  },
+  "engines": [
+    {
+      "answers": 2401,
+      "citationCi95": [
+        93.1,
+        95.0
+      ],
+      "citationRatePct": 94.1,
+      "engine": "ChatGPT",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    },
+    {
+      "answers": 2096,
+      "citationCi95": [
+        87.7,
+        90.4
+      ],
+      "citationRatePct": 89.1,
+      "engine": "Google AI Overviews",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    },
+    {
+      "answers": 2234,
+      "citationCi95": [
+        83.6,
+        86.6
+      ],
+      "citationRatePct": 85.1,
+      "engine": "Google AI Mode",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    },
+    {
+      "answers": 2264,
+      "citationCi95": [
+        84.8,
+        87.6
+      ],
+      "citationRatePct": 86.3,
+      "engine": "Gemini",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    },
+    {
+      "answers": 678,
+      "citationCi95": [
+        92.4,
+        95.9
+      ],
+      "citationRatePct": 94.4,
+      "engine": "Claude",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    },
+    {
+      "answers": 453,
+      "citationCi95": [
+        99.2,
+        100.0
+      ],
+      "citationRatePct": 100.0,
+      "engine": "Perplexity",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    },
+    {
+      "answers": 2,
+      "citationCi95": [
+        34.2,
+        100.0
+      ],
+      "citationRatePct": 100.0,
+      "engine": "Grok",
+      "mentionCi95": null,
+      "mentionRatePct": null,
+      "mentionSample": 0
+    }
+  ],
+  "citation_categories": [
+    {
+      "category": "Editorial articles, listicles and company sites",
+      "citations": 37369,
+      "sharePct": 91.1
+    },
+    {
+      "category": "Review and directory platforms",
+      "citations": 2360,
+      "sharePct": 5.8
+    },
+    {
+      "category": "Community and social discussions",
+      "citations": 783,
+      "sharePct": 1.9
+    },
+    {
+      "category": "Video and creator roundups",
+      "citations": 245,
+      "sharePct": 0.6
+    },
+    {
+      "category": "Government and academic",
+      "citations": 146,
+      "sharePct": 0.4
+    },
+    {
+      "category": "Encyclopedias and business registries",
+      "citations": 138,
+      "sharePct": 0.3
+    }
+  ],
+  "ai_weather_engines": [
+    {
+      "citationRateLatestPct": 100.0,
+      "citationSpanPct": 16.7,
+      "daysMeasured": 12,
+      "driftScore": 59,
+      "engine": "ChatGPT",
+      "series": [
+        {
+          "answers": 792,
+          "citationRatePct": 95.3,
+          "day": "2026-11-09",
+          "domainTurnoverPct": 33.3
+        },
+        {
+          "answers": 27,
+          "citationRatePct": 92.6,
+          "day": "2026-11-10",
+          "domainTurnoverPct": 88.9
+        },
+        {
+          "answers": 274,
+          "citationRatePct": 85.8,
+          "day": "2026-11-11",
+          "domainTurnoverPct": 82.4
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 100.0,
+          "day": "2026-11-12",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 90.0,
+          "day": "2026-11-14",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 210,
+          "citationRatePct": 98.6,
+          "day": "2026-11-16",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 400,
+          "citationRatePct": 99.0,
+          "day": "2026-11-20",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 100.0,
+          "day": "2026-11-21",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 100.0,
+          "day": "2026-11-22",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 100.0,
+          "day": "2026-11-23",
+          "domainTurnoverPct": 100.0
+        }
+      ],
+      "state": "Choppy"
+    },
+    {
+      "citationRateLatestPct": 90.0,
+      "citationSpanPct": 77.7,
+      "daysMeasured": 12,
+      "driftScore": 95,
+      "engine": "Google AI Overviews",
+      "series": [
+        {
+          "answers": 667,
+          "citationRatePct": 88.6,
+          "day": "2026-11-09",
+          "domainTurnoverPct": 78.8
+        },
+        {
+          "answers": 22,
+          "citationRatePct": 95.5,
+          "day": "2026-11-10",
+          "domainTurnoverPct": 85.7
+        },
+        {
+          "answers": 246,
+          "citationRatePct": 80.1,
+          "day": "2026-11-11",
+          "domainTurnoverPct": 75.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 45.0,
+          "day": "2026-11-12",
+          "domainTurnoverPct": 94.4
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 20.0,
+          "day": "2026-11-14",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 154,
+          "citationRatePct": 75.3,
+          "day": "2026-11-16",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 361,
+          "citationRatePct": 95.8,
+          "day": "2026-11-20",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 9,
+          "citationRatePct": 77.8,
+          "day": "2026-11-21",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 80.0,
+          "day": "2026-11-22",
+          "domainTurnoverPct": 97.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 90.0,
+          "day": "2026-11-23",
+          "domainTurnoverPct": 91.9
+        }
+      ],
+      "state": "Storm"
+    },
+    {
+      "citationRateLatestPct": 95.0,
+      "citationSpanPct": 29.2,
+      "daysMeasured": 12,
+      "driftScore": 74,
+      "engine": "Google AI Mode",
+      "series": [
+        {
+          "answers": 665,
+          "citationRatePct": 70.8,
+          "day": "2026-11-09",
+          "domainTurnoverPct": 66.7
+        },
+        {
+          "answers": 27,
+          "citationRatePct": 92.6,
+          "day": "2026-11-10",
+          "domainTurnoverPct": 85.7
+        },
+        {
+          "answers": 274,
+          "citationRatePct": 73.7,
+          "day": "2026-11-11",
+          "domainTurnoverPct": 85.7
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 90.0,
+          "day": "2026-11-12",
+          "domainTurnoverPct": 94.7
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 100.0,
+          "day": "2026-11-14",
+          "domainTurnoverPct": 97.1
+        },
+        {
+          "answers": 210,
+          "citationRatePct": 98.1,
+          "day": "2026-11-16",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 400,
+          "citationRatePct": 94.2,
+          "day": "2026-11-20",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 90.0,
+          "day": "2026-11-21",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 19,
+          "citationRatePct": 89.5,
+          "day": "2026-11-22",
+          "domainTurnoverPct": 96.7
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 95.0,
+          "day": "2026-11-23",
+          "domainTurnoverPct": 100.0
+        }
+      ],
+      "state": "Storm"
+    },
+    {
+      "citationRateLatestPct": 95.0,
+      "citationSpanPct": 45.0,
+      "daysMeasured": 12,
+      "driftScore": 93,
+      "engine": "Gemini",
+      "series": [
+        {
+          "answers": 687,
+          "citationRatePct": 87.5,
+          "day": "2026-11-09",
+          "domainTurnoverPct": 78.8
+        },
+        {
+          "answers": 27,
+          "citationRatePct": 92.6,
+          "day": "2026-11-10",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 274,
+          "citationRatePct": 74.8,
+          "day": "2026-11-11",
+          "domainTurnoverPct": 88.9
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 90.0,
+          "day": "2026-11-12",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 100.0,
+          "day": "2026-11-14",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 210,
+          "citationRatePct": 95.2,
+          "day": "2026-11-16",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 400,
+          "citationRatePct": 99.0,
+          "day": "2026-11-20",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 70.0,
+          "day": "2026-11-21",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 55.0,
+          "day": "2026-11-22",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 95.0,
+          "day": "2026-11-23",
+          "domainTurnoverPct": 100.0
+        }
+      ],
+      "state": "Storm"
+    },
+    {
+      "citationRateLatestPct": 100.0,
+      "citationSpanPct": 20.0,
+      "daysMeasured": 11,
+      "driftScore": 63,
+      "engine": "Claude",
+      "series": [
+        {
+          "answers": 99,
+          "citationRatePct": 99.0,
+          "day": "2026-11-07",
+          "domainTurnoverPct": 88.9
+        },
+        {
+          "answers": 147,
+          "citationRatePct": 98.0,
+          "day": "2026-11-09",
+          "domainTurnoverPct": 51.9
+        },
+        {
+          "answers": 11,
+          "citationRatePct": 100.0,
+          "day": "2026-11-10",
+          "domainTurnoverPct": 85.7
+        },
+        {
+          "answers": 207,
+          "citationRatePct": 86.5,
+          "day": "2026-11-11",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 20,
+          "citationRatePct": 90.0,
+          "day": "2026-11-12",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 70,
+          "citationRatePct": 100.0,
+          "day": "2026-11-16",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 80,
+          "citationRatePct": 100.0,
+          "day": "2026-11-20",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 80.0,
+          "day": "2026-11-21",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 80.0,
+          "day": "2026-11-22",
+          "domainTurnoverPct": 97.4
+        },
+        {
+          "answers": 10,
+          "citationRatePct": 100.0,
+          "day": "2026-11-23",
+          "domainTurnoverPct": 100.0
+        }
+      ],
+      "state": "Choppy"
+    },
+    {
+      "citationRateLatestPct": 100.0,
+      "citationSpanPct": 0.0,
+      "daysMeasured": 7,
+      "driftScore": 38,
+      "engine": "Perplexity",
+      "series": [
+        {
+          "answers": 11,
+          "citationRatePct": 100.0,
+          "day": "2026-11-06",
+          "domainTurnoverPct": null
+        },
+        {
+          "answers": 104,
+          "citationRatePct": 100.0,
+          "day": "2026-11-07",
+          "domainTurnoverPct": 82.4
+        },
+        {
+          "answers": 161,
+          "citationRatePct": 100.0,
+          "day": "2026-11-09",
+          "domainTurnoverPct": 78.8
+        },
+        {
+          "answers": 8,
+          "citationRatePct": 100.0,
+          "day": "2026-11-10",
+          "domainTurnoverPct": 88.9
+        },
+        {
+          "answers": 19,
+          "citationRatePct": 100.0,
+          "day": "2026-11-11",
+          "domainTurnoverPct": 62.1
+        },
+        {
+          "answers": 70,
+          "citationRatePct": 100.0,
+          "day": "2026-11-16",
+          "domainTurnoverPct": 100.0
+        },
+        {
+          "answers": 80,
+          "citationRatePct": 100.0,
+          "day": "2026-11-20",
+          "domainTurnoverPct": 100.0
+        }
+      ],
+      "state": "Breezy"
+    }
+  ]
+}

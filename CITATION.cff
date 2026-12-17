@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "State of AI Recommendations Index and AI Weather Drift Dataset (2026)"
+message: "If you use this dataset in reporting, search research, or GEO benchmarking, please cite LLM Monster (https://llmmonster.com/index/)."
+type: dataset
+authors:
+  - family-names: Weiskopf
+    given-names: Amos
+    affiliation: "LLM Monster (Tevelis Limited)"
+repository-code: "https://github.com/amosWeiskopf/state-of-ai-recommendations-dataset"
+url: "https://llmmonster.com/index/"
+license: CC-BY-4.0
+version: "2026.12.17"
+date-released: "2026-12-17"
+keywords:
+  - AI search
+  - generative engine optimization
+  - GEO
+  - SEO
+  - LLM citations
+  - ChatGPT
+  - Perplexity
+  - Google AI Overviews
+  - Gemini
+  - Claude
+  - open data

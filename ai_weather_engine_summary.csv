@@ -1,0 +1,7 @@
+engine,days_measured,citation_rate_latest_pct,citation_span_pct,drift_score_0_100,weather_state
+ChatGPT,12,100.0,16.7,59,Choppy
+Google AI Overviews,12,90.0,77.7,95,Storm
+Google AI Mode,12,95.0,29.2,74,Storm
+Gemini,12,95.0,45.0,93,Storm
+Claude,11,100.0,20.0,63,Choppy
+Perplexity,7,100.0,0.0,38,Breezy

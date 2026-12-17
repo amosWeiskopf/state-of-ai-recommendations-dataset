@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "title": "State of AI Recommendations Index and AI Weather Drift Dataset (2026)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-17",
+    "creators": [
+      {
+        "name": "Weiskopf, Amos",
+        "affiliation": "LLM Monster (Tevelis Limited, llmmonster.com)"
+      }
+    ],
+    "description": "Empirical open dataset measuring buyer-question citations and day-over-day model drift across 10,128 real AI assistant answers, 50 multi-day site audits, and 43,696 extracted source citations (2026-11-06 to 2026-11-23). Key finding: 93.9% of cited links (41,041 of 43,696) point to third-party domains rather than the recommended company's own site. Includes per-assistant citation rates with Wilson 95% confidence intervals (ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Claude, Perplexity, Grok), 6 third-party source categories, and 57 engine-day volatility observations from the LLM Monster AI Weather Report. Canonical live study: https://llmmonster.com/index/",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "AI search",
+      "generative engine optimization",
+      "GEO",
+      "SEO",
+      "LLM citations",
+      "ChatGPT",
+      "Google AI Overviews",
+      "Perplexity",
+      "Gemini",
+      "Claude",
+      "model drift"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://llmmonster.com/index/",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://llmmonster.com/ai-weather/",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      }
+    ]
+  }
+}
