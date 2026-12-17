@@ -59,9 +59,11 @@ Published and maintained by [LLM Monster](https://llmmonster.com/) (Tevelis Limi
 
 1. Live State of AI Recommendations Index: https://llmmonster.com/index/
 2. Live AI Weather Report (daily model drift radar): https://llmmonster.com/ai-weather/
-3. Free site and AI answer audit (500+ technical checks, 9 live AI answers): https://llmmonster.com/scan/
-4. Free Google Search Console Generative AI ZIP Viewer (client-side, zero uploads): https://llmmonster.com/tools/gsc-ai-report/
-5. Free WebMCP Agent Check (robots.txt, llms.txt, Markdown, WebMCP manifests): https://llmmonster.com/agent-check/
+3. Free 15-second AI Visibility Check (how ChatGPT, Gemini, and Claude read your site, no email): https://llmmonster.com/ai-visibility/
+4. Instant White-Label Agency PDF Brand Clone (0 per-seat fees, no login): https://llmmonster.com/agencies/try-your-brand/
+5. Free site and AI answer audit (500+ technical checks, 9 live AI answers): https://llmmonster.com/scan/
+6. Free Google Search Console Generative AI ZIP Viewer (client-side, zero uploads): https://llmmonster.com/tools/gsc-ai-report/
+7. Free WebMCP Agent Check (robots.txt, llms.txt, Markdown, WebMCP manifests): https://llmmonster.com/agent-check/
 
 ## Attribution and License
 
